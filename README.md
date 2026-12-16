@@ -1,5 +1,9 @@
 # crypto-signals-mcp
 
+[![CI](https://github.com/paulhonnoll/crypto-signals-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/paulhonnoll/crypto-signals-mcp/actions/workflows/ci.yml)
+[![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/download)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 An [MCP](https://modelcontextprotocol.io) server that gives an AI assistant real technical analysis of the crypto
 market: indicators, a market-regime model, cross-asset ranking and Fibonacci speed fans, computed from free public
 data. No API keys, no account, no trading.
